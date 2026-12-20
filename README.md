@@ -3,7 +3,7 @@
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:243B55&height=190&section=header&text=Leandro%20Santos&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=16"
   width="100%"
-  alt="Banner Leandro Santos"
+  alt="Banner Leandro S. Santos"
 />
 
 ### Olá! Eu sou o Leandro 👋
