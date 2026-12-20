@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Banner principal -->
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:243B55&height=190&section=header&text=Leandro%20Santos&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=16"
   width="100%"
@@ -58,23 +57,28 @@ Este perfil reúne meus estudos, projetos acadêmicos e minha evolução como de
 
 <div align="center">
 
+<!-- Cartão de resumo do perfil: alternativa ao cartão de commits que estava apresentando erro -->
 <img
-  height="165"
-  src="https://github-readme-stats.vercel.app/api?username=LeandroSSantos20&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF&text_color=C9D1D9&include_all_commits=true"
-  alt="Estatísticas do GitHub"
+  width="95%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LeandroSSantos20&theme=github_dark"
+  alt="Resumo do perfil GitHub"
 />
-&nbsp;
+
+<br/><br/>
+
+<!-- Linguagens mais utilizadas -->
 <img
-  height="165"
+  height="180"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroSSantos20&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
   alt="Linguagens mais utilizadas"
 />
 
-<br/>
+<br/><br/>
 
+<!-- Gráfico de atividade: endereço atualizado para o novo serviço hospedado no Cloudflare Workers -->
 <img
   width="95%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=LeandroSSantos20&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeandroSSantos20&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true"
   alt="Gráfico de atividade no GitHub"
 />
 
