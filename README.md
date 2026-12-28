@@ -48,6 +48,9 @@ Este perfil reúne meus estudos, projetos acadêmicos e minha evolução como de
 ### Ferramentas
 
 <img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git"/>
+<img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Nodejs" title="Nodejs"/>
+
+
 
 </div>
 
