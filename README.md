@@ -70,11 +70,11 @@ Este perfil reúne meus estudos, projetos acadêmicos e minha evolução como de
 <br/><br/>
 
 <!-- Linguagens mais utilizadas -->
-<img
+<!-- <img
   height="180"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroSSantos20&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
   alt="Linguagens mais utilizadas"
-/>
+/> -->
 
 <br/><br/>
 
